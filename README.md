@@ -205,7 +205,3 @@ Une application Streamlit a été développée directement dans Snowflake (`HOUS
 ```
 
 ---
-
-## 👤 Auteur
-
-**Matthieu Ayina** — MBA Big Data & IA, ESG Paris
